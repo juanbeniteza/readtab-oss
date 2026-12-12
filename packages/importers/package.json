@@ -1,0 +1,22 @@
+{
+  "name": "@readtab/importers",
+  "version": "0.0.0",
+  "description": "Goodreads, StoryGraph and readtab export parsers, plus title/author normalization (M1b.1, M1.12).",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  }
+}

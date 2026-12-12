@@ -1,0 +1,22 @@
+{
+  "name": "@readtab/isbn",
+  "version": "0.0.0",
+  "description": "ISBN parsing, cleaning and ISBN-10 to ISBN-13 conversion (M1.1).",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  }
+}

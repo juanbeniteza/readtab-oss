@@ -1,0 +1,22 @@
+{
+  "name": "@readtab/mcp",
+  "version": "0.0.0",
+  "description": "The readtab MCP server: local-file mode over a CSV export, and remote mode against a readtab account (M1b.2, M3.7).",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  }
+}
